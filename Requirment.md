@@ -22,11 +22,11 @@ Example:
 
     * A shorten URL:
 
-    http://cus.dev.cybozu.xyz/Wf94v9
+    > http://cus.dev.cybozu.xyz/Wf94v9
 
     * A URL to view the analytics data:
 
-    http://cus.dev.cybozu.xyz/Wf94v9+
+    > http://cus.dev.cybozu.xyz/Wf94v9+
 
     4.2 The analytics data contains the following information.
 
@@ -45,16 +45,17 @@ Develop an extension for Google Chrome that allows user can create a short URL o
 
 ### Deployment Requirements
 
-This service can be easily deployed on a linux server.
-Note:
+* This service can be easily deployed on a linux server.
+**Note:**
 
-The domain of the server running this service will be registered by Cybozu.
-The server and the domain deploying this service will be given to developers of this project.
-Development Requirements
-Source code of the project will be stored on github.com in the below repository.
+* The domain of the server running this service will be registered by Cybozu.
+* The server and the domain deploying this service will be given to developers of this project.
+### Development Requirements
+* Source code of the project will be stored on github.com in the below repository.
 
-https://github.com/cvn-intern-2018/cus
+> https://github.com/cvn-intern-2018/cus
 
-You can freely to choose a programming language, 3rd party library and framework to develop this project. However the libraries, frameworks which are used that must be open source and freely be used for commercial product.
+* You can freely to choose a programming language, 3rd party library and framework to develop this project. 
+* However the libraries, frameworks which are used that must be open source and freely be used for commercial product.
 
-You're allowed use only free software to develop the project.
+* You're allowed use only free software to develop the project.
