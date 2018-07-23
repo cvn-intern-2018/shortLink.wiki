@@ -1,7 +1,7 @@
 # Specification
 
 ## 1. Screen
-![](./screen_1.PNG)
+![](https://imgur.com/3ckvgJN)
 
 ## 2. Summary
     User can input original URL and press Shorten button to have short URL, or can also customize yourself short URL if this short URL is not exists.
@@ -28,13 +28,13 @@
 
     When user press Shorten button, a error notify is showed if one of these case occurs:
 - Input original text is empty
-![](/emptytext.PNG)
+![](https://imgur.com/ji3IN59)
 
 - Contain space between URL
-![](./space.PNG)
+![](https://imgur.com/xwaPjiB)
 
 - Contain all number in textbox
-![](./number.PNG)
+![](https://imgur.com/JMcsedy)
 
 - Contain UTF-8 characters
-![](./utf8.PNG)
+![](https://imgur.com/SDf1Zyd)
