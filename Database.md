@@ -1,6 +1,6 @@
 ### Overview
 
-![](./ERD_Database.PNG)
+![](./ERD_Database.png)
 
 ### Table 1: url
 
