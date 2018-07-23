@@ -1,6 +1,6 @@
 ### Overview
 
-![](https://bit.ly/2mAlCov)
+![](https://i.imgur.com/yCHOxI5.png)
 
 ### Table 1: url
 
