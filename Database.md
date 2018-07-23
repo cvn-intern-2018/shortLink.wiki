@@ -1,29 +1,28 @@
 ### Overview
 
-![Picture](https://lh3.googleusercontent.com/9jAZz754QJgqHd_aLXYyt3baIKSyHWzkYin5TQQX2FG7Ws1eLTZVBRCAA7xILp0nYseRKnMceIlQrRXH1A1oMET926mQBSdVLTxsjASeehiqtOliNA0b_u4bpi_uNHaI_itjyQWLMFuJ08qnxLOkba6JAlruBnMKR14d8DrcIBioYpEwIasvgA0sfW3bQYhPzePoGZN6Qsw812DE2znQfKDELudVXcIG1GnAKf21kg3-7F1bGgNP2UN89ZvyaT22SyYBDPM9U2_g_vdXykq2ExL6OltlixsdE_G4oPCXXlJ-FPR-Cg1mc0vJFCT54pSSSVhpajgsE47MmY2NWgLP9j99C0ZutN7ewAKO1AYFSCAl75ZjMdyp3U93cKm_xitakd7ZbsMhDEQ5x0yIm3JTn23IXxdAGPgXOWrhIlXUxEHOvdn_S1JXGX56I5Ap0Da_tegrLwI_mKUCch2hv_DRi-Ug1c8_3-FPr1fsUnYdlemqTZByBA9UFDncJK70YdtFK_MyvEjUCvpSSS9Hj6OaukD0gUoThofn09oDWHm-U8eCGgZcZQLPhz2uLxE7h4PXGSjnWjO0ODrWJ_AraRJLrSHh1P7KyfhZU0_tFg=w461-h255-no)
-
+![](https://lh3.googleusercontent.com/mAebh-uM8WuBQX7uRxlGAxEJOUnbNT4g4wi8gIZzNrL8iBDDjG6YSFjQMqUJSMCBwH8n-EfoU5h7kHZibdzfd5A-FZW1Ys13yPcSLhsL-ZeZE-Z4vLIEFfNnzS3R6DTP3YwgsMmnHwHGzUe66d6r9-DGi7FGxXHhLSsCnlX8V14g5Lb5ibX9wBx0sajuwhKZvLJqoflczo8cWPMhwH0i-tLSwohS8Z6WRdV9GnT-BFky6UdaL5tISdxIi0FHEQted341GAN2dYC6V9EQr-eNq_5K8I_rNdE-_nFtZtbpuRcV_UIqMk9zJdJkpsLN9tHcWuAElmTIgU5Cy3nRScI8ys3Wav3-lVO8w6DY5iztDdhkyjlUOuTiQQk373HdmowyzY-IxeTD-rqhsgo2uu-NSTHLvRWzVkZ0iO_XCrIFjwOPrH98NRTgPXmKo-6bKNxuA41iCeVDoeAlfM5bCvhlWDZOLST_95dNtw_AKrR2c6kYthZzetlxwfFIb-y9E_cY3TUO7mr4DFZE7-dpcHmSoyLUn7u4x5DQibzcqvcJiThSfegWru0Ile-U8plsJC_GHHTQcqEkWQwsqbTAqBNzdoz6D200nUw41UTUtA=w440-h273-no)
 
 ### Table 1: url
 
-Descript the info of URL
+Describe the info of URL
 
-* **id**: int(10) 
+* **id**: int(10) auto increment.
 
-* ulr: varchar(256) 
+* ulr: TEXT(1000) original link, Maximum 2048 characters.
 
-* short_url: varchar(6)
+* short_url: varchar(20)
 
-* num_click: int(11)
+* num_click: int(11) number of click.
 
-* time_create: timestamp
+* time_create: timestamp Time each create short link.
 
 
 ### Table 2: info
 
-* **id**: bigint(20) 
+* **id**: bigint(20) auto increment.
 
-* id_url: int(10)
+* id_url: int(10) foreign key of **id** in url.
 
-* time_click: timestamp
+* time_click: timestamp Time of click short link.
 
 * browser: tinyint(4)
