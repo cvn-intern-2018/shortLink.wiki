@@ -1,6 +1,6 @@
 ### Overview
 
-![](./ERD_Database.png)
+![](https://bit.ly/2mAlCov)
 
 ### Table 1: url
 
