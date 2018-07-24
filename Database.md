@@ -27,4 +27,5 @@ Describe the info of URL
 * **browser**: VARCHAR(20) Name of browser has been open.
 
 > Primary key : **id**
+
 > Foreign key : **id_url** references url(**id**) 
