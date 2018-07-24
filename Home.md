@@ -26,7 +26,7 @@
     * When enter into Item-1, Item-2 is hidden
     * If Item-1 is invalid, a error notification is showed as ***5. Error*** catalogue
     * If Item-1 is valid, Item-6 and Item-7 is showed
-        * If original url do not exist in database, short will be generated and showed in Item-8
+        * If original url do not exist in database, short URL will be generated and showed in Item-8
         * If original url existed in database, its will access in database and show in Item-8   and can also Item-9 (One original link can have maximum 2 short link,one is generated, one is customized)
   * When Item-5 is entered, condition is Item-1 is entered
     * If it existed in databse, Item-13 is showed
