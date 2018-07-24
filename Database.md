@@ -1,6 +1,6 @@
 ### Overview
 
-![](https://i.imgur.com/yCHOxI5.png)
+![](https://i.imgur.com/A23HqE6.png)
 
 ### Table 1: url
 
@@ -8,21 +8,23 @@ Describe the info of URL
 
 * **id**: int(10) auto increment.
 
-* ulr: TEXT(1000) original link, Maximum 2048 characters.
+* **original_url**: TEXT(2048) original link, Maximum 2048 characters.
 
-* short_url: varchar(20)
+* **shorten_url**: VARCHAR(20) Maximum 20 characters when user use customize.
 
-* num_click: int(11) number of click.
+* **time_create**: TIMESTAMP Time each create short link.
 
-* time_create: timestamp Time each create short link.
+> Primary key : **id**
 
-
-### Table 2: info
+### Table 2: url_info
 
 * **id**: bigint(20) auto increment.
 
-* id_url: int(10) foreign key of **id** in url table.
+* **id_url**: int(10) foreign key of **id** in url table.
 
-* time_click: timestamp Time of click short link.
+* **time_click**: TIMESTAMP Time of click short link.
 
-* browser: tinyint(4)
+* **browser**: VARCHAR(20) Name of browser has been open.
+
+> Primary key : **id**
+> Foreign key : **id_url** references url(**id**) 
