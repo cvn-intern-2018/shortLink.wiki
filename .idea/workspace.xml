@@ -2,11 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ca644868-3b8d-4860-bfaf-c2015313d409" name="Default" comment="">
-      <change afterPath="$PROJECT_DIR$/Specification Home Screen.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Database.md" beforeDir="false" afterPath="$PROJECT_DIR$/Database.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Specification Chart.md" beforeDir="false" afterPath="$PROJECT_DIR$/Specification Chart Screen.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -39,11 +36,13 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Home.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Home.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Home.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor />
+              <first_editor relative-caret-position="187">
+                <caret line="11" column="12" selection-start-line="11" selection-start-column="12" selection-end-line="11" selection-end-column="12" />
+              </first_editor>
               <second_editor />
             </state>
           </provider>
@@ -85,12 +84,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/_Sidebar.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="68">
-                <caret line="4" column="51" lean-forward="true" selection-start-line="4" selection-start-column="51" selection-end-line="4" selection-end-column="51" />
+              <first_editor relative-caret-position="85">
+                <caret line="5" selection-start-line="5" selection-end-line="5" selection-end-column="79" />
               </first_editor>
               <second_editor />
             </state>
@@ -108,8 +107,9 @@
         <option value="$PROJECT_DIR$/Test CheckList.md" />
         <option value="$PROJECT_DIR$/Test Checklist.md" />
         <option value="$PROJECT_DIR$/Specification Chart.md" />
-        <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/Database.md" />
+        <option value="$PROJECT_DIR$/_Sidebar.md" />
+        <option value="$PROJECT_DIR$/Home.md" />
       </list>
     </option>
   </component>
@@ -125,7 +125,7 @@
   <component name="PhpServers">
     <servers />
   </component>
-  <component name="ProjectFrameBounds">
+  <component name="ProjectFrameBounds" extendedState="6">
     <option name="x" value="2" />
     <option name="y" value="2" />
     <option name="width" value="1493" />
@@ -182,18 +182,18 @@
       <workItem from="1532317663945" duration="216000" />
       <workItem from="1532317899573" duration="3864000" />
       <workItem from="1532325281145" duration="6961000" />
-      <workItem from="1532417070894" duration="2777000" />
+      <workItem from="1532417070894" duration="3221000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="13818000" />
+    <option name="totallyTimeSpent" value="14262000" />
   </component>
   <component name="ToolWindowManager">
-    <frame x="2" y="2" width="1493" height="1028" extended-state="0" />
+    <frame x="-8" y="-8" width="1936" height="1176" extended-state="6" />
     <editor active="true" />
     <layout>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.24847664" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.19114584" />
       <window_info anchor="bottom" id="TODO" order="6" />
       <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
       <window_info anchor="bottom" id="Event Log" order="7" side_tool="true" />
@@ -327,16 +327,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Test Checklist.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="272">
-            <caret line="16" column="30" lean-forward="true" selection-start-line="16" selection-start-column="30" selection-end-line="16" selection-end-column="30" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/Specification Chart Screen.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
@@ -365,10 +355,12 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Home.md">
+    <entry file="file://$PROJECT_DIR$/Test Checklist.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor />
+          <first_editor relative-caret-position="272">
+            <caret line="16" column="30" lean-forward="true" selection-start-line="16" selection-start-column="30" selection-end-line="16" selection-end-column="30" />
+          </first_editor>
           <second_editor />
         </state>
       </provider>
@@ -376,8 +368,18 @@
     <entry file="file://$PROJECT_DIR$/_Sidebar.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="68">
-            <caret line="4" column="51" lean-forward="true" selection-start-line="4" selection-start-column="51" selection-end-line="4" selection-end-column="51" />
+          <first_editor relative-caret-position="85">
+            <caret line="5" selection-start-line="5" selection-end-line="5" selection-end-column="79" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Home.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="187">
+            <caret line="11" column="12" selection-start-line="11" selection-start-column="12" selection-end-line="11" selection-end-column="12" />
           </first_editor>
           <second_editor />
         </state>
