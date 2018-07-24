@@ -1,5 +1,5 @@
 * [Home](https://github.com/cvn-intern-2018/shortLink/wiki)
 * [Requirement](https://github.com/cvn-intern-2018/shortLink/wiki/Requirment)
-* [Specification Chart](https://github.com/cvn-intern-2018/shortLink/wiki/Chart-Specification)
+* [Specification Chart](https://github.com/cvn-intern-2018/shortLink/wiki/Specification-Chart)
 * [Database](https://github.com/cvn-intern-2018/shortLink/wiki/Database)
 * [Checklist](https://github.com/cvn-intern-2018/shortLink/wiki/Test-Checklist)
