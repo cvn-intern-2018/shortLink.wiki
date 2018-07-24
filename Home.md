@@ -1,7 +1,7 @@
 # Specification
 
 ## 1. Screen
-![](https://i.imgur.com/3ckvgJN.png)
+![](https://i.imgur.com/a/0KkVOw2.png)
 
 ## 2. Summary
     User can input original URL and press Shorten button to have short URL, or can also customize yourself short URL if this short URL is not exists.
