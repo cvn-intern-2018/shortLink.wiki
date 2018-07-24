@@ -1,7 +1,13 @@
-# Specification
 
 
-## 1. Screen
+
+#  Specification
+* [Screen](#<a-name="screen">-1.-screen)
+* [Summary](#<a-name="summary">2.-summary)
+* [Item Description](#<a-name="description">3.-item-descriptions)
+* [Operation](#<a-name="operation">-4.-operation)
+
+## <a name="screen"> 1. Screen
 
 * Case1:
 
@@ -15,11 +21,11 @@
 
 ![](https://i.imgur.com/7UpD1bh.png)
 
-## 2. Summary
+## <a name="summary">2. Summary
 
-* Display analytics data of Shorten URL.
+> Display analytics data of Shortener  URL.
 
-## 3. Item descriptions
+## <a name="description">3. Item descriptions
 
 * Item 1: The original url, display in one line.
 * Item 2: The shorten url.
@@ -33,10 +39,10 @@
 * Item 10: Total clicks of timeframe.
 * Item 11:  Name of browser.
 * Item 12:  Total clicks of browser in timeframe.
-* Item 13:  Chart when have no click in time frame.
+* Item 13:  Chart when have no click in timeframe.
 * Item 14:  Alert when shorten url have not click.
 
-## 4. Operation
+##<a name="operation"> 4. Operation
 
 * Item 5 appear when hover item 1.
 * Item 8 appear when click item 6, 7.
