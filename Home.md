@@ -22,8 +22,8 @@
  - Item-13: Label notify error when short URL already exists, default is hidden
 
  ## 4. Operation
-  * When Item-1 is clicked:
-    * Item-2 is hidden
+  * When Item-3 is clicked:
+    * When enter into Item-1, Item-2 is hidden
     * If Item-1 is invalid, a error notification is showed as ***5. Error*** catalogue
     * If Item-1 is valid, Item-6 and Item-7 is showed
         * If original url do not exist in database, short will be generated and showed in Item-8
