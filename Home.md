@@ -19,7 +19,7 @@
  - Item-10: Short URL
  - Item-11: Copy button, to copy short URL into buffer
  - Item-12: Icon chart, press to view access chart on browsers
- - Item-13: Label notifi erroe when short URL already exists, default is hidden
+ - Item-13: Label notify error when short URL already exists, default is hidden
 
  ## 4. Operation
   * When Item-1 is clicked:
