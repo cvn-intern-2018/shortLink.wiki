@@ -23,7 +23,7 @@
 
  ## 4. Operation
   * When Item-3 is clicked:
-    * When enter into Item-1, Item-2 is hidden
+    * When input into Item-1, Item-2 is hidden
     * If Item-1 is invalid, a error notification is showed as ***5. Error*** catalogue
     * If Item-1 is valid, Item-6 and Item-7 is showed
         * If original url do not exist in database, short URL will be generated and showed in Item-8
@@ -38,7 +38,7 @@
 
   ## 5. Error
 
-    When user press Shorten button, a error notify is showed if one of these case occurs:
+    When user click Shorten button, a error notify is showed if one of these case occurs:
 - Input original text is empty
 ![](https://i.imgur.com/ji3IN59.png)
 
