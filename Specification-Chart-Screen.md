@@ -11,7 +11,7 @@
 
 * Case1:
 
-![](https://i.imgur.com/bZs7p3S.png)
+![](https://i.imgur.com/ynSZYNp.png)
 
 * Case2:
 
@@ -27,7 +27,7 @@
 
 ## <a name="description">3. Item descriptions
 
-* Item 1: The original url, display in one line.
+* Item 1: Popup tag shows original link.
 * Item 2: The shorten url.
 * Item 3: Time created shorten url.
 * Item 4: Total clicks of shorten url.
@@ -41,6 +41,7 @@
 * Item 12:  Total clicks of browser in timeframe.
 * Item 13:  Chart when have no click in timeframe.
 * Item 14:  Alert when shorten url have not click.
+* Item 15: 
 
 ## <a name="operation">4. Operation
 
