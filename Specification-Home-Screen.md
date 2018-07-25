@@ -4,7 +4,8 @@
 ![](https://i.imgur.com/E2dYQ1y.png)
 
 ## 2. Summary
-    User can input original URL and press Shorten button to have short URL, or can also customize yourself short URL if this short URL is not exists.
+    User can input original URL and press Shorten button to have short URL,
+ or can also customize yourself short URL if this short URL is not exists.
 
 ## 3. Item Description
  - Item-1: Input original text
