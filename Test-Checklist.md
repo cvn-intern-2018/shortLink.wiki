@@ -6,13 +6,13 @@ Describe test case for testing can happen in the web application Shortener URL.
 
 * Success
 
-    * Input valid as URL defined by RFC-3986 in the textbox. 
+    * Input valid as URL in the textbox. 
     
     * Input shortened URL except for URL of the website.
     
 * Failure 
 
-    * Input invalid URL in the textbox. Don't flow rules for length, character, rules.
+    * Input invalid URL in the textbox. Don't flow rules for length, rules.
     
     * Value of textbox is empty but click on submit button "Short Link".
     
