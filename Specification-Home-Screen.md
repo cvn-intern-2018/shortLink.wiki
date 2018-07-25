@@ -38,7 +38,7 @@
 
   ## 5. Error
 
-    When user click Shorten button, a error notify is showed if one of these case occurs:
+    When user click Shorten button, a error notification is showed if one of these case occurs:
 - Input original text is empty
 ![](https://i.imgur.com/ji3IN59.png)
 
