@@ -16,23 +16,23 @@ Describe test case for testing can happen in the web application Shortener URL.
     
     * Value of textbox is empty but click on submit button "Short Link".
     
-    * Get URL of the website go to create short URL.
+    * Using short URL by URL of the domain a website.
     
     * Input customize shortener URL exists in the database.
     
-    * When have hacker attack( ex: SQL injection,...)
+    * When website have hacker attack( ex: SQL injection,...)
     
 ##### 2. Redirect User To Original URL
 
 * Success
 
-    * Valid Original URL. When Short URL has been created. Click Short URL will redirect user new tabs to the web page of the original URL. 
+    * Valid Original URL. When Short URL has been created. When you click Short URL will redirect user new tab with a website of the original URL. 
     
 * Failure
 
     * Input invalid URL.
     
-     * When have hacker attack( ex: SQL injection,...)
+     * When website have hacker attack( ex: SQL injection,...)
 
 ##### 3. Analytics Data & Draw Chart UI
 
@@ -40,13 +40,11 @@ Describe test case for testing can happen in the web application Shortener URL.
 
     * Add a plus appended at the end of the valid short URL to view the analytics data.
     
-    * Displayed the analytics data on the chart with all-time special month have 28,29,30,31 days.
-    
 * Failure
 
     * Input invalid URL.
 
-    *  When have hacker attack( ex: SQL injection,...)
+    *  When website have hacker attack( ex: SQL injection,...)
 
 ##### 4. Support on Browser 
 
@@ -55,8 +53,6 @@ Describe test case for testing can happen in the web application Shortener URL.
 * Firefox 31+
 
 * Safari 7+
-
-* Opera
 
 * Microsoft Edge
 
