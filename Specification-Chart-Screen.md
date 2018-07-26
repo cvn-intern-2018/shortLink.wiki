@@ -9,17 +9,11 @@
 
 ## <a name="screen"> 1. Screen
 
-* Case1:
+
 
 ![](https://i.imgur.com/ynSZYNp.png)
 
-* Case2:
 
-![](https://i.imgur.com/t1720xV.png)
-
-* Case3:
-
-![](https://i.imgur.com/7UpD1bh.png)
 
 ## <a name="summary">2. Summary
 
@@ -28,24 +22,45 @@
 ## <a name="description">3. Item descriptions
 
 * Item 1: Popup tag shows original link.
-* Item 2: The shorten url.
-* Item 3: Time created shorten url.
-* Item 4: Total clicks of shorten url.
-* Item 5: Full link original url.
-* Item 6: Button click to copy original url.
-* Item 7: Button click to copy shorten url. 
-* Item 8: Notify when copy success.
-* Item 9: Dropdown menu to choose timeframe to display the analytics data ( Default 2 hours).
-* Item 10: Total clicks of timeframe.
-* Item 11:  Name of browser.
-* Item 12:  Total clicks of browser in timeframe.
-* Item 13:  Chart when have no click in timeframe.
-* Item 14:  Alert when shorten url have not click.
-* Item 15: 
+* Item 2: The original link displays the first 64 characters.
+* Item 3: Button click to copy original URL.
+* Item 4: Popup notification.
+* Item 5: Shorten link (text color is blue).
+* Item 6: Button click to copy shorten URL (Background color is blue).
+* Item 7: Time creates of shortening the link ( dd - mm - yyyy ).
+* Item 8: Total clicks of shortening the link.
+* Item 9: Drop-down menu to select time-frame will be analyzed ( Default all time).
+* Item 10: Image icon.
+* Item 11: Number clicks in time_frame.
+* Item 12: Space of chart( include *item 13* & *item 14*).
+* Item 13: Name of the browser.
+* Item 14: Number clicks of the browser.
 
 ## <a name="operation">4. Operation
 
-* Item 5 appear when hover item 1.
-* Item 8 appear when click item 6, 7.
-* When the total of clicks in timeframe is 0, case 2 will create.
-* When the total of clicks is 0, item 9 hidden, case 3 will create.
+* When opening the browser, add "+" sign to the end of the Shorten URL or click *item analyze* in Home screen to access the analysis page.
+
+Example:  ![](https://i.imgur.com/Jpcdmv8.png)
+
+* *Item 1* is hidden in default.
+* When you mouse on *Item 2*, *Item 1* will appear.
+* When you lick *item 3*:
+    * Opacity of item 3 is decreased by 50%.
+    * *Item 4* will show in 0.5s.
+    * Content of *Item 4* is "Original link is saved in buffer".
+    * Original link is saved in the buffer.
+* When you lick *Item 6*:
+    * Opacity of *Item 6* is decreased by 50%.
+    * *Item 4* will show in 0.5s.
+    * Content of *Item 4* is "Original link is saved in buffer".
+    * Original link is saved in the buffer.
+* When total clicks of ( *Item 8* ) are 0:
+    * *Item 9* is hidden.
+    * Content of *Item 11* is "No data to analyze"
+    * *Item 12* is hidden.
+    * *Item 13* & *Item 14* are hidden.
+* When you select timeframe in Item 9 if the sum of clicks in this timeframe is 0:
+    * Chart of *Item 12* is empty.
+    * *Item 13* & *Item 14* are hidden.
+    
+    
