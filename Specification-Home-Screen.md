@@ -43,7 +43,7 @@ The user can input original URL and click on Shorten button to have short URL
 
 
  ## <a id="invalid">5. Valid URL Rule</a>
-  - Structure URL correct includes
+  - The correct URL structure includes
     - Internet Protocol
     - Domain and sub-domain
     - Path
