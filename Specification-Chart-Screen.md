@@ -32,7 +32,7 @@
 * Item 9: Drop-down menu to select time-frame will be analyzed ( Default all time).
 * Item 10: Image icon.
 * Item 11: Number clicks in time_frame.
-* Item 12: Space of chart( include *item 13* & *item 14*).
+* Item 12: Space of chart( include **item 13** & **item 14**).
 * Item 13: Name of the browser.
 * Item 14: Number clicks of the browser.
 
@@ -42,25 +42,25 @@
 
 Example:  ![](https://i.imgur.com/Jpcdmv8.png)
 
-* *Item 1* is hidden in default.
-* When you mouse on *Item 2*, *Item 1* will appear.
-* When you lick *item 3*:
+* **Item 1** is hidden in default.
+* When you mouse on **Item 2**, **Item 1** will appear.
+* When you lick **item 3**:
     * Opacity of item 3 is decreased by 50%.
-    * *Item 4* will show in 0.5s.
-    * Content of *Item 4* is "Original link is saved in buffer".
+    * **Item 4** will show in 0.5s.
+    * Content of **Item 4** is "Original link is saved in buffer".
     * Original link is saved in the buffer.
-* When you lick *Item 6*:
-    * Opacity of *Item 6* is decreased by 50%.
-    * *Item 4* will show in 0.5s.
-    * Content of *Item 4* is "Original link is saved in buffer".
+* When you lick **Item 6**:
+    * Opacity of **Item 6** is decreased by 50%.
+    * **Item 4** will show in 0.5s.
+    * Content of **Item 4** is "Original link is saved in buffer".
     * Original link is saved in the buffer.
-* When total clicks of ( *Item 8* ) are 0:
-    * *Item 9* is hidden.
-    * Content of *Item 11* is "No data to analyze"
-    * *Item 12* is hidden.
-    * *Item 13* & *Item 14* are hidden.
+* When total clicks of ( **Item 8** ) are 0:
+    * **Item 9** is hidden.
+    * Content of **Item 11** is "No data to analyze"
+    * **Item 12** is hidden.
+    * **Item 13** & **Item 14** are hidden.
 * When you select timeframe in Item 9 if the sum of clicks in this timeframe is 0:
-    * Chart of *Item 12* is empty.
-    * *Item 13* & *Item 14* are hidden.
+    * Chart of **Item 12** is empty.
+    * **Item 13** & **Item 14** are hidden.
     
     
