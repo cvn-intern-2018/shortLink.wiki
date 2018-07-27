@@ -1,13 +1,13 @@
 
 
 
-#  Specification
+# 1 Specification
 * [Screen](#<a-name="screen">-1.-screen)
 * [Summary](#<a-name="summary">2.-summary)
 * [Item Description](#<a-name="description">3.-item-descriptions)
 * [Operation](#<a-name="operation">-4.-operation)
 
-## <a name="screen"> 1. Screen
+## <a name="screen"> 1.1 Screen
 
 
 
@@ -15,11 +15,11 @@
 
 
 
-## <a name="summary">2. Summary
+## <a name="summary">1.2 Summary
 
 > Display analytics data of Shortener  URL.
 
-## <a name="description">3. Item descriptions
+## <a name="description">1.3 Item descriptions
 
 * Item 1: Popup tag shows original link.
 * Item 2: The original link displays the first 64 characters.
@@ -29,14 +29,14 @@
 * Item 6: Button click to copy shorten URL (Background color is blue).
 * Item 7: Time creates of shortening the link ( dd - mm - yyyy ).
 * Item 8: Total clicks of shortening the link.
-* Item 9: Drop-down menu to select time-frame will be analyzed ( Default all time).
+* Item 9: Drop-down menu to select time-frame will be analyzed. Include 2 hours, day, week, month, all time. (Default all time).
 * Item 10: Image icon.
 * Item 11: Number clicks in time_frame.
 * Item 12: Space of chart( include **item 13** & **item 14**).
 * Item 13: Name of the browser.
 * Item 14: Number clicks of the browser.
 
-## <a name="operation">4. Operation
+## <a name="operation">1.4 Operation
 
 * When opening the browser, add "+" sign to the end of the Shorten URL or click *item analyze* in Home screen to access the analysis page.
 
@@ -59,8 +59,13 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
     * Content of **Item 11** is "No data to analyze"
     * **Item 12** is hidden.
     * **Item 13** & **Item 14** are hidden.
-* When you select timeframe in Item 9 if the sum of clicks in this timeframe is 0:
-    * Chart of **Item 12** is empty.
-    * **Item 13** & **Item 14** are hidden.
+* When you select timeframe in Item 9:
+    * If the sum of clicks in this timeframe is 0:
+        * Chart of **Item 12** is empty.
+        * **Item 13** & **Item 14** are hidden.
+    * **Item 11** show the sum of number clicks in timeframe.
+    *  Chart in **Item 12** will be changed. 
     
-    
+# 2 Internal specification
+  
+##   2.1
