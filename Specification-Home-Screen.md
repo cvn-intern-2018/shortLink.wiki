@@ -27,19 +27,20 @@ The user can input original URL and click on Shorten button to have short URL
  
  ## 4. Operation
   * By default, Item 7,8,9,10,11,12,16 is hidden
-  * When user input some characters into Item-1, Item-2 is hidden
-  * When user click on Item-3, if Item-1 is [invalid](#invalid), an [error](#error) notification is showed
-  * When Item-3 is clicked and Item-6 is empty, Item 8,9,11 are showed
-      * If original URL has existed in the database, it access in database and show in Item-12 and can also Item-16 (One original link can have maximum 2 short links, one is generated, one is customized)
+  * If Item-1 is empty, Item-2 is showed. When user input some characters into Item-1, Item-2 is hidden
+  * When user clicks on Item-3:
+    * If Item-1 is [invalid](#invalid), an [error](#error) notification is showed
+    * If Item-1 is valid and Item-6 is empty, Item 8,9,11 are showed
+      * If original URL (Item-1) has existed in the database, it access in database and show in Item-12 and can also Item-16 (One original link can have maximum 2 short links, one is generated, one is customized)
       * If not, short URL will be generated and show in Item-12
 
-  * When Item-3 is clicked and Item-6 is not empty:
-    * If it has existed in the database, Item-7 is showed
-    * If not, customize URL is saved in database and Item 8,9,11,16 are showed
+    * If Item-1 is valid and Item-6 is not empty (maximum 20 letters):
+      * If customize URL(Item-6) has existed in the database, Item-7 is showed
+      * If not, customize URL is saved in database and Item 8,9,11,16 are showed
  
-  * When user click Item-13: It will redirect to original URL 
-  * When the user clicks Item-14: Short URL is copied into the buffer. You can paste into the path to redirect to original URL. You can add plus character(+) at the end of short URL to view data analytic or click Item-15
-  * When the user clicks Item-15, a new screen appears in a new tab. In this screen, we will see information of short link(total click, creation time,...) and chart of this short link
+  * When user clicks on Item-13: It will redirect to original URL 
+  * When user clicks on Item-14: Short URL is copied into the buffer. You can paste into the path to redirect to original URL. You can add plus character(+) at the end of short URL to view data analytic or clicks on Item-15
+  * When the user clicks on Item-15, a new screen appears in a new tab. In this screen, we will see information of short link(total click, creation time,...) and chart of this short link
 
 
  ## <a id="invalid">5. Valid URL Rule</a>
