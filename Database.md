@@ -26,6 +26,8 @@ ALTER TABLE `url`
   ALTER TABLE `url`
     MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 ```
+**Description url table**
+
 * **id**: BIGINT(20) unsigned auto increment.
 
 * **url_original**: TEXT(2048) original link, Maximum 2048 characters.
@@ -43,19 +45,6 @@ ALTER TABLE `url`
 
 **access**
 
-* **id**: BIGINT(20) unsigned auto increment.
-
-* **browser**: TINYINT(4)
-    * 1: Chrome.
-    * 2: Firefox.
-    * 3: Opera Desktop.
-    * 4: Safari.
-    * 5: Microsoft Edge.
-    * 6: Internet Explore.
-    * 0: Others browsers...
-
-* **clicked_time**: TEXT Time of access shorten url (YmdHis)
-
 ```
  
 CREATE TABLE `access` (
@@ -71,3 +60,18 @@ ALTER TABLE `access`
     ADD CONSTRAINT `access_id_foreign` FOREIGN KEY (`id`) REFERENCES `url` (`id`);
 
 ```
+**Description access table**
+
+* **id**: BIGINT(20) unsigned auto increment.
+
+* **browser**: TINYINT(4)
+    * 1: Chrome.
+    * 2: Firefox.
+    * 3: Opera Desktop.
+    * 4: Safari.
+    * 5: Microsoft Edge.
+    * 6: Internet Explore.
+    * 0: Others browsers...
+
+* **clicked_time**: TEXT Time of access shorten url (YmdHis)
+
