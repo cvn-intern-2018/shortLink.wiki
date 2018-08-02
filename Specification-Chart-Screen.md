@@ -2,10 +2,14 @@
 
 
 # 1 Specification
-* [Screen](#<a-name="screen">-1.-screen)
-* [Summary](#<a-name="summary">2.-summary)
-* [Item Description](#<a-name="description">3.-item-descriptions)
-* [Operation](#<a-name="operation">-4.-operation)
+* [Screen](#screen)
+* [Summary](#summary)
+* [Item Description](#<descriptions)
+* [Operation](#operation)
+* [Internal specification](#intenalspec)
+    * [Schema, data](#schema)
+    * [Parameters of request](#parameters)
+* [Check list](#checklist)
 
 ## <a name="screen"> 1.1 Screen
 
@@ -66,13 +70,14 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
     * **Item 11** show the sum of number clicks in timeframe.
     *  Chart in **Item 12** will be changed. 
     
-# 2 Internal specification
+#<a name="intenalspec"> 2 Internal specification
   
-##   2.1 Schema, data
+## <a name="schema">  2.1 Schema, data
 ### Schema
 > "access" table
 
-    Click [here](https://github.com/cvn-intern-2018/shortLink/wiki/Database) for more infomation. 
+   * Click [here](https://github.com/cvn-intern-2018/shortLink/wiki/Database) for more infomation.
+    
    
 
 ### Data
@@ -87,7 +92,7 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
 ```
     UPDATE access SET clicked_time = new_clicked_time WHERE id = id AND browser = browser
 ```
-##   2.2 Parameters of request
+##  <a name="parameters"> 2.2 Parameters of request
 
 > List
 
@@ -105,7 +110,7 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
     </tr>
   </table>
 
-# 3 Checklist
+# 3 <a name="checklist">Checklist
 
 ## Show statistics of URL
 * Success
