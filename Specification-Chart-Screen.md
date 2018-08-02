@@ -70,8 +70,58 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
   
 ##   2.1 Schema, data
 ### Schema
-> User table
+> "access" table
+
+    Click [here](https://github.com/cvn-intern-2018/shortLink/wiki/Database) for more infomation. 
+   
+
 ### Data
+> Operation on table 'access'
+
+* SELECT
+```
+    SELECT FROM access WHERE id = id
+    
+```
+* UPDATE
+```
+    UPDATE access SET clicked_time = new_clicked_time WHERE id = id AND browser = browser
+```
 ##   2.2 Parameters of request
 
+> List
+
+* GET /
+  <table>
+    <th>Change type</th>
+    <th>Parameters</th>
+    <th>Value</th>
+    <th>Note</th>
+    <tr>
+      <td>Modify</td>
+      <td>url_shorten</td>
+      <td>string</td>
+      <td>url_shorten is needed to analyze</td>
+    </tr>
+  </table>
+
 # 3 Checklist
+
+## Show statistics of URL
+* Success
+    * Show correct information of URL
+* Fail
+    * Show incorrect information of URL
+## Copy to buffer
+* Success
+   * Url_original or url_shorten are copied in the buffer.
+    * Message "Success" has appeared when copy successfully
+* Fail
+    * Cannot copy in the buffer.
+    * Message "Success" has appeared although copy fallible.
+    * Message "Success" has appeared when copy successfully
+## Show chart of URL
+* Success
+    * Show correct info of chart when change timeframe.
+* Fail
+    * Show incorrect info of chart when change timeframe.
