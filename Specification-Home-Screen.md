@@ -28,20 +28,21 @@ User can inputs original URL and clicking on Shorten button to have short URL
  
  ## 4. Operation
   * By default, Item 6,7,9 are hidden
-  * If Item-1 is empty, Item-2 is showed. When user inputs some characters into Item-1, Item-2 is hidden
+  * If Item-1 is empty, Item-2 is shown. When user inputs some characters into Item-1, Item-2 is hidden
   * When user clicks on Item-8:
-    * If Item-1 is [invalid](#invalid), Item-6 is showed
+    * If Item-1 is [invalid](#invalid), Item-6 is shown
     * If Item-5 is empty
       * If original URL (Item-1) has existed in the database with generating type, it access in the database and show in Item-9 (One original link can have more than 1 short link, one is generated, others are customized)
-      * If not, short URL will be generated and show in Item-9 (only show Item-13, Item-17 is not showed)
+      * If not, short URL will be generated and show in Item-9 (only show Item-13, Item-17 is not shown)
 
     * If Item-5 is not empty (maximum 20 letters): Only input alphabet character, number, underline and horizontal line(horizontal line not be placed at the first of string)
-      * If customize URL(Item-6) has existed in the database, Item-7 is showed
-      * If not, customize URL is saved in database and Item-9 is showed (only show Item-17, Item-13 is not showed)
+      * If customize URL(Item-6) has existed in the database, Item-7 is shown
+      * If not, customize URL is saved in database and Item-9 is shown (only show Item-17, Item-13 is not shown)
  
   * When user clicks on Item-14: It will redirect to original URL 
-  * When user clicks on Item-15: Short URL is copied into the buffer. You can paste into the path to redirect to original URL. You can add plus character(+) at the end of short URL to view data analytic or clicks on Item-16
+  * When user clicks on Item-15: Short URL is copied into the clipboard. 
   * When the user clicks on Item-16, a new screen appears in a new tab. In this screen, we will see information of short link(total click, creation time,...) and chart of this short link
+  * In addition, you can add plus character(+) at the end of short URL to view data analytic 
 
 
  ## <a id="invalid">5. Valid URL Rule</a>
