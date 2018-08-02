@@ -17,8 +17,8 @@
         <entry file="file://$PROJECT_DIR$/Database.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="338">
-                <caret line="63" lean-forward="true" selection-start-line="63" selection-end-line="63" />
+              <first_editor relative-caret-position="493">
+                <caret line="44" lean-forward="true" selection-start-line="44" selection-end-line="44" />
               </first_editor>
               <second_editor />
             </state>
@@ -171,12 +171,12 @@
       <workItem from="1532913622172" duration="4000" />
       <workItem from="1532913637088" duration="13000" />
       <workItem from="1533088556412" duration="599000" />
-      <workItem from="1533181262391" duration="1009000" />
+      <workItem from="1533181262391" duration="1153000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="33634000" />
+    <option name="totallyTimeSpent" value="33778000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="-8" y="-8" width="1936" height="1176" extended-state="6" />
@@ -606,8 +606,8 @@
     <entry file="file://$PROJECT_DIR$/Database.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="338">
-            <caret line="63" lean-forward="true" selection-start-line="63" selection-end-line="63" />
+          <first_editor relative-caret-position="493">
+            <caret line="44" lean-forward="true" selection-start-line="44" selection-end-line="44" />
           </first_editor>
           <second_editor />
         </state>
