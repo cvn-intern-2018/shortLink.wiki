@@ -68,4 +68,10 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
     
 # 2 Internal specification
   
-##   2.1
+##   2.1 Schema, data
+### Schema
+> User table
+### Data
+##   2.2 Parameters of request
+
+# 3 Checklist
