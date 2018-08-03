@@ -56,7 +56,7 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
 * When you select timeframe in Item 12:
     * **Item 11** show the sum of number clicks in timeframe.
     
-#<a name="intenalspec"> 2 Internal specification
+# <a name="intenalspec"> 2 Internal specification
   
 ## <a name="schema">  2.1 Schema, data
 ### Schema
