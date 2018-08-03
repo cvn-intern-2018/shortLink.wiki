@@ -1,6 +1,5 @@
 
 
-
 # 1 Specification
 * [Screen](#screen)
 * [Summary](#summary)
@@ -48,10 +47,10 @@ Example:  ![](https://i.imgur.com/Jpcdmv8.png)
 * When you mouse on **Item 2**, **Item 1** will appear.
 * When you lick **item 3**:
     * Content of **Item 4** is "Copy original link success".
-    * Original link is saved in the buffer.
+    * Original link is saved in the clipboard.
 * When you lick **Item 6**:
     * Content of **Item 4** is "Copy shorten link success".
-    * Original link is saved in the buffer.
+    * Original link is saved in the clipboard.
 * When total clicks of ( **Item 8** ) are 0:
     * **Item 9** is hidden.
 * When you select timeframe in Item 12:
