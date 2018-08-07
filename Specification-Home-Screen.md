@@ -35,7 +35,7 @@ User can inputs original URL and clicking on Shorten button to have short URL
       * If original URL (Item-1) has existed in the database with generating type, it accesses in the database and show all in Item-13 (One original link can have more than 1 short link, one is generated, others are customized)
       * If not, key short will be generated. We check until key short doesn't has in database and show in Item-13
 
-    * If Item-5 is not empty (maximum 20 letters): Only input alphabet character, number, underline and horizontal line(horizontal line not be placed at the first of string)
+    * If Item-5 is not empty (minimun is 7 and maximum is 20 letters): Only input alphabet character, number, underline and horizontal line(horizontal line not be placed at the first of string)
       * If customize URL(Item-6) has existed in the database, Item-7 is shown
       * If not, customize URL is saved in database and show in Item-13 
  
