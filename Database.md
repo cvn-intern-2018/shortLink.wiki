@@ -49,20 +49,25 @@ ALTER TABLE `url`
  
 CREATE TABLE `access` (
   `id` bigint(20) UNSIGNED NOT NULL,
+  `url_id` bigint(20) UNSIGNED NOT NULL,
   `browser` tinyint(4) NOT NULL,
   `clicked_time` text COLLATE utf8mb4_unicode_ci NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 ALTER TABLE `access`
-  ADD PRIMARY KEY (`id`,`browser`);
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `access_url_id_foreign` (`url_id`);
   
 ALTER TABLE `access`
-    ADD CONSTRAINT `access_id_foreign` FOREIGN KEY (`id`) REFERENCES `url` (`id`);
+  ADD CONSTRAINT `access_url_id_foreign` FOREIGN KEY (`url_id`) REFERENCES `url` (`id`);
+
 
 ```
 **Description access table**
 
 * **id**: BIGINT(20) unsigned auto increment.
+
+* **url_id**: BIGINT(20) unsigned auto increment.
 
 * **browser**: TINYINT(4)
     * 1: Chrome.
@@ -73,5 +78,5 @@ ALTER TABLE `access`
     * 6: Internet Explore.
     * 0: Others browsers...
 
-* **clicked_time**: TEXT Time of access shorten url (YmdHis)
+* **clicked_time**: TEXT Time of access shorten url 
 
