@@ -4,7 +4,7 @@
  
 ## <a name="class diagram" >Class diagram
 
-![](https://i.imgur.com/1vc3eEQ.png)
+![](https://i.imgur.com/4l0BdxG.png)
 
 ## <a name="description"> Table
 
